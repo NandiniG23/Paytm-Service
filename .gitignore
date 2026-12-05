@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+uploads/*
+!uploads/.gitkeep
+!uploads/resumes/.gitkeep
+!uploads/kyc/.gitkeep
+*.log
